@@ -1,16 +1,28 @@
-## Hi there 👋
+<!-- Personal Heading -->
 
-<!--
-**AidenAC/AidenAC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Aiden 👋
 
-Here are some ideas to get you started:
+💻 Software Developer | IT Professional | Music Producer & Creative Technologist
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build modern web applications, explore scalable backend systems, and create technology-driven experiences that blend creativity with functionality.
+
+<!-- About Me Section -->
+
+## About Me
+
+- 🎓 Computer Science graduate based in Metro Detroit
+- 🔧 Working in IT while building full-stack web applications
+- 🎵 House music producer and DJ inspired by Detroit techno culture
+- 📚 Passionate about continuous learning, problem solving, and creative technology
+
+<!-- Featured Project Section -->
+
+## My Latest Project
+
+### SoundChain
+A centralized marketing platform built with Django and Tailwind CSS for managing artist releases, social links, and content.
+
+**Tech Stack:**  
+Django • Tailwind CSS • MySQL • DigitalOcean
+
+🔗 Live Demo: https://soundcha.in
