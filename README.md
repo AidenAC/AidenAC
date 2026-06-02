@@ -22,7 +22,11 @@ I build modern web applications, explore scalable backend systems, and create te
 ### SoundChain
 A centralized marketing platform built with Django and Tailwind CSS for managing artist releases, social links, and content.
 
+https://soundcha.in
+
 **Tech Stack:**  
 Django • Tailwind CSS • MySQL • DigitalOcean
 
-🔗 Live Demo: https://soundcha.in
+🔗 Live Demo: https://youtu.be/hOoa_WZSnVA
+
+🔗 My Profile: https://sirenthedj.soundcha.in
