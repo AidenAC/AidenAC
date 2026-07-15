@@ -15,6 +15,8 @@ I build modern web applications, explore scalable backend systems, and create te
 - 🎵 House music producer and DJ inspired by Detroit techno culture
 - 📚 Passionate about continuous learning, problem solving, and creative technology
 
+🔗 Check out my portfolio: https://aidenac.github.io
+
 <!-- Featured Project Section -->
 
 ## My Latest Project
