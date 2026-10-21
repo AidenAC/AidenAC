@@ -10,7 +10,7 @@ I build modern web applications, explore scalable backend systems, and create te
 
 ## About Me
 
-- 🎓 Computer Science graduate based in Metro Detroit
+- 🎓 Bachelor's Degree in Computer Science, actively pursuing a Master's Degree in Data Science, based in Metro Detroit
 - 🔧 Working in IT while building full-stack web applications
 - 🎵 House music producer and DJ inspired by Detroit techno culture
 - 📚 Passionate about continuous learning, problem solving, and creative technology
